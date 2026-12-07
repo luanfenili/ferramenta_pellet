@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+Base_dados_TCC_pellet.xlsx

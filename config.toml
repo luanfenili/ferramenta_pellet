@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#24493A"
+backgroundColor = "#F8FAF8"
+secondaryBackgroundColor = "#EEF3EF"
+textColor = "#1B2621"
+borderColor = "#D5DFD8"
+dataframeHeaderBackgroundColor = "#EEF3EF"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap, sans-serif"
+headingFontWeights = 600
+baseFontSize = 15
+baseRadius = "8px"
+showWidgetBorder = true
+chartCategoricalColors = ["#24493A", "#B9801C", "#4F6497", "#6E9A82", "#A8453F", "#7D8A83"]
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
